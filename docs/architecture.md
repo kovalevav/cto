@@ -963,9 +963,7 @@ Stage 1 → Stage 2 → Stage 3 → Stage 4
 ### 8.3 Localization Approach
 
 **Supported Languages (Initial):**
-- English (en)
-- Spanish (es)
-- French (fr)
+- Russian (ru)
 
 **Implementation:**
 - Flutter's intl package with ARB files
