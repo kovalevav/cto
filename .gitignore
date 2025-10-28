@@ -52,7 +52,9 @@ app.*.map.json
 
 # Supabase local
 supabase/.temp
+supabase/.branches
 supabase/functions/.build
+supabase/seed.sql
 
 # Code generation
 *.g.dart
