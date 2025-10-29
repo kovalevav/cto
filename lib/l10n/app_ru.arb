@@ -1,0 +1,79 @@
+{
+  "@@locale": "ru",
+  "appName": "ShiftTracker",
+  "@appName": {
+    "description": "The application name"
+  },
+  "welcome": "Добро пожаловать",
+  "@welcome": {
+    "description": "Welcome message"
+  },
+  "login": "Войти",
+  "@login": {
+    "description": "Login button text"
+  },
+  "logout": "Выйти",
+  "@logout": {
+    "description": "Logout button text"
+  },
+  "email": "Электронная почта",
+  "@email": {
+    "description": "Email field label"
+  },
+  "password": "Пароль",
+  "@password": {
+    "description": "Password field label"
+  },
+  "checkIn": "Начать смену",
+  "@checkIn": {
+    "description": "Check in button text"
+  },
+  "checkOut": "Завершить смену",
+  "@checkOut": {
+    "description": "Check out button text"
+  },
+  "schedule": "Расписание",
+  "@schedule": {
+    "description": "Schedule screen title"
+  },
+  "profile": "Профиль",
+  "@profile": {
+    "description": "Profile screen title"
+  },
+  "settings": "Настройки",
+  "@settings": {
+    "description": "Settings screen title"
+  },
+  "darkMode": "Тёмная тема",
+  "@darkMode": {
+    "description": "Dark mode toggle label"
+  },
+  "language": "Язык",
+  "@language": {
+    "description": "Language settings label"
+  },
+  "error": "Ошибка",
+  "@error": {
+    "description": "Generic error message"
+  },
+  "success": "Успешно",
+  "@success": {
+    "description": "Generic success message"
+  },
+  "loading": "Загрузка...",
+  "@loading": {
+    "description": "Loading indicator text"
+  },
+  "retry": "Повторить",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  "cancel": "Отмена",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  "save": "Сохранить",
+  "@save": {
+    "description": "Save button text"
+  }
+}
